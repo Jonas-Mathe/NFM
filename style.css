@@ -141,9 +141,7 @@ button,
     box-sizing: border-box;
 }
 
-@media (max-width: 768px) {
-   .rechnung {}
-}
+
 
 math-field {
     width: 100%;
