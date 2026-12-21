@@ -132,10 +132,23 @@ div * {
  border: 3px;
  flex-grow: 1;
  margin-right: 30rem;
+}                                         
+
+div {
+    display: flex;
+    flex-grow: 1;
 }
 
 img {
    object-fit: contain;
    border: none 3px;
    margin-right: 20rem; 
+}
+
+#rechnung {
+    margin-right: 50rem;
+}
+
+#mathe-container {
+    margin-right: 40rem;
 }
