@@ -121,19 +121,6 @@ p.warning {
     font-weight: bold;
 }
 
-html {
-    font-size: 1vw;
-    line-height: 1.5;
-    width: 100%;
-}
-
-
-.knopf {
-    width: 90%;
-    max-width: 100%;
-}
-
-
 button,
 .weiter-button {
     width: 100%;
@@ -141,9 +128,14 @@ button,
     box-sizing: border-box;
 }
 
+div * {
+ border: 3px;
+ flex-grow: 1;
+ margin-right: 30rem;
+}
 
-
-math-field {
-    width: 100%;
-
+img {
+   object-fit: contain;
+   border: none 3px;
+   margin-right: 20rem; 
 }
