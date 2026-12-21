@@ -129,7 +129,7 @@ button,
 }
 
 div * {
- border: 3px;
+ border: none 3px;
  flex-grow: 1;
  margin-right: 30rem;
 }                                         
@@ -137,16 +137,19 @@ div * {
 div {
     display: flex;
     flex-grow: 1;
+    border: none 1px;
+    gap: 2px;
 }
 
 img {
    object-fit: contain;
    border: none 3px;
-   margin-right: 20rem; 
+   height: auto;
+   width: 40rem; 
 }
 
 #rechnung {
-    margin-right: 50rem;
+    margin-right: 50%;
 }
 
 #mathe-container {
@@ -155,4 +158,8 @@ img {
 
 html {
     font-size: 1vw;
+}
+
+#knopf {
+    width: 60%;
 }
