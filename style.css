@@ -152,3 +152,7 @@ img {
 #mathe-container {
     margin-right: 40rem;
 }
+
+html {
+    font-size: 1vw;
+}
