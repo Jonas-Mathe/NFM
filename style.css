@@ -148,18 +148,18 @@ img {
    width: 40rem; 
 }
 
-#rechnung {
+.rechnung {
     margin-right: 50%;
 }
 
-#mathe-container {
-    margin-right: 40rem;
+.mathe-container {
+    max-width: 60rem;
 }
 
 html {
     font-size: 1vw;
 }
 
-#knopf {
+.knopf {
     width: 60%;
 }
